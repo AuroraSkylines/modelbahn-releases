@@ -1,0 +1,1921 @@
+{
+  "format": 1,
+  "game": {
+    "version": "0.9.2",
+    "files": [
+      {
+        "path": "GameAssembly.dll",
+        "size": 44419072,
+        "sha256": "91d9d7615fdad621613cbc1fbf5311ddd62a264904331b201a960e5219f7fae9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/GameAssembly.dll.gz",
+        "packed_size": 14750812,
+        "packed_sha256": "b69006586b27b39f860234b7fdce6b65352b8ea1982f3be08cd9721bb2f04723"
+      },
+      {
+        "path": "Modellbahn-Werkstatt.exe",
+        "size": 667136,
+        "sha256": "133cb53b9a3bcfcc32e505535727a6c11facf14a727439a526235f6a2d0705eb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt.exe.gz",
+        "packed_size": 174886,
+        "packed_sha256": "69973a8952c7a491fc72a38ddae8370bf1a761ac60bd32cc1b757f834da0389d"
+      },
+      {
+        "path": "UnityCrashHandler64.exe",
+        "size": 1669552,
+        "sha256": "923b4c147a70487f6411bcfee7c3a6fc8ffba5619b20a2f2484d7ac4eacaf6d5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/UnityCrashHandler64.exe.gz",
+        "packed_size": 521167,
+        "packed_sha256": "a9ab75b12ace59af8008e12a8aacd2052badf26df2b3b9cc50edaa1e85a14516"
+      },
+      {
+        "path": "UnityPlayer.dll",
+        "size": 36853160,
+        "sha256": "261438fd3c20f061ca28e052d73511a312138dfa51338a939807158ec2272d92",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/UnityPlayer.dll.gz",
+        "packed_size": 16043644,
+        "packed_sha256": "28e2907f499b7795d5713ec2d5c99aec35b255ecdeb4dc1e49252e735a2976c5"
+      },
+      {
+        "path": "baselib.dll",
+        "size": 239536,
+        "sha256": "c14649a205c6d4f598080d9e70f360361cef54661d5211fe88fe3c1777ec8c7a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/baselib.dll.gz",
+        "packed_size": 117130,
+        "packed_sha256": "5e76c3b6649395ffae7838925ceb109e3ca48023b28406f5b31bacb965c4c1a0"
+      },
+      {
+        "path": "D3D12/D3D12Core.dll",
+        "size": 4725304,
+        "sha256": "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/D3D12/D3D12Core.dll.gz",
+        "packed_size": 1795410,
+        "packed_sha256": "bbac4da8639f50834aeb30d034ef8269b56d3da43f061ef0c9f52791c83d35f4"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/RuntimeInitializeOnLoads.json",
+        "size": 2885,
+        "sha256": "70e5a597c147541a2179c15d465a0a5c2b413949dbf4be86f13665bf769caf99",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/RuntimeInitializeOnLoads.json.gz",
+        "packed_size": 534,
+        "packed_sha256": "307c1c20cccd51b41f6954666f620a1daee1080f9dfba2c02f0b77c335c5fd38"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/ScriptingAssemblies.json",
+        "size": 4049,
+        "sha256": "e0b669749a60f94e00b3dd96d39a2dc9b89b531d2b9b921733ae24515d9a51a6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/ScriptingAssemblies.json.gz",
+        "packed_size": 847,
+        "packed_sha256": "4ceba42ad028b3df38d2f568be334aa64a24e475a5d09e501d54b3bd3df8c009"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/app.info",
+        "size": 31,
+        "sha256": "d2cff55976a8f06749d7ab7c85d919800c711f4f6bda1d303112215964e893ce",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/app.info.gz",
+        "packed_size": 43,
+        "packed_sha256": "87e11067dadd1ed75341eb7dcb7957874f1dcdd69e4b1d84b276c1918575ac4e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/boot.config",
+        "size": 156,
+        "sha256": "a8abebd092fbbbc970ec107b298e25f219d44501c3d037b561f4f6fd7dd100fa",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/boot.config.gz",
+        "packed_size": 144,
+        "packed_sha256": "5207236a34a4c5cda431d468073feab6870e37784851d1d5fec31ba0280918fa"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/globalgamemanagers",
+        "size": 404180,
+        "sha256": "d30ccb778e16a56bb15a10d59f13ce50257dd27c96a07fd604932d8ce798a05b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/globalgamemanagers.gz",
+        "packed_size": 97447,
+        "packed_sha256": "f1b8ca54c07d4869c161863200d38a92543ade0e93b84f615d8c2e1de76c5f94"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/globalgamemanagers.assets",
+        "size": 1045224,
+        "sha256": "dff436448d65a6a6dabaa34fd8ab614f563f0ca78360999cf3d3450f5a4383fe",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/globalgamemanagers.assets.gz",
+        "packed_size": 249541,
+        "packed_sha256": "2f421b05d58b9cc50b9e808c21613dbb45c01e6cdedf747e795a675c40efaa12"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/globalgamemanagers.assets.resS",
+        "size": 3378704,
+        "sha256": "662587a856f69262a5f9503e1e48b478ec934e2769c8c6762de7886f8dd85734",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/globalgamemanagers.assets.resS.gz",
+        "packed_size": 1785762,
+        "packed_sha256": "37e7bc98249581c89391968e39da82841dc0dffd6b79ed071196ca74ba80fd1d"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/level0",
+        "size": 3508,
+        "sha256": "10e4b6da7b7d87712f5f9f9770e22e9e919d66dfde9f279291719369c0356985",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/level0.gz",
+        "packed_size": 1215,
+        "packed_sha256": "9944161fc780baf2aa93554fd4dab4fb1056955e08b82ff3c83236b7c013132f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/resources.assets",
+        "size": 182867192,
+        "sha256": "54f4873c9df069164a4345959a08c1bd1731db5f3609d5aed9368b3a23eaefd7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/resources.assets.gz",
+        "packed_size": 66546587,
+        "packed_sha256": "12095257ca43472f6d051fe79d3aa2f177664ddcf4b385757c7639dc347ebe60"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/resources.assets.resS",
+        "size": 192130912,
+        "sha256": "1e5fb92d1f7b3f23ea11c1882906dcdecd1c2ea36e8408266f3c8f7e3a8a1169",
+        "url": "https://github.com/AuroraSkylines/modelbahn-releases/releases/download/v0.9.2/Modellbahn-Werkstatt_Data__resources.assets.resS.gz",
+        "packed_size": 124370172,
+        "packed_sha256": "11ee18f2d91148fd8aaa27320da396b60ca6895817e3be982cd3588202e0d3b7"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/sharedassets0.assets",
+        "size": 1668,
+        "sha256": "9aa6231162e1dde0c67fc531dc6a1dc33dc01ac831e74a600c03bfce19856d2c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/sharedassets0.assets.gz",
+        "packed_size": 723,
+        "packed_sha256": "b42ea96fa0a9fb03951bc178b89ee491a6eea3620528b8da799e960f333b8627"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/sharedassets0.assets.resS",
+        "size": 524288,
+        "sha256": "393efe6399536384aa91bdfc4e64f244b4d3e1fbb6a4ff145c483ffee64ccb36",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/sharedassets0.assets.resS.gz",
+        "packed_size": 94279,
+        "packed_sha256": "d3e597aab2fff87f0752f489e5c5d57289d136f3ec31d3dd5a6450cba3062b94"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/Plugins/x86_64/lib_burst_generated.dll",
+        "size": 402944,
+        "sha256": "9df1c6e15446b2f2b7638ce5bfc1ab7f6b2adf3c47eda9b2234ac6a3363f849c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/Plugins/x86_64/lib_burst_generated.dll.gz",
+        "packed_size": 178371,
+        "packed_sha256": "4fdae0f3a94ad2b9c251f864a4fe1ab0598854cae5b851b49362ddedde1fe720"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/Resources/unity default resources",
+        "size": 5883716,
+        "sha256": "32b58bdb9cf090212b46a8ca7436dcdae89e4ef43e9d55a835233c21d1347734",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/Resources/unity%20default%20resources.gz",
+        "packed_size": 902726,
+        "packed_sha256": "706e039e47c0691b5f3de828c2e25283488924214b31d886c012cc54c5cf7f11"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/Resources/unity_builtin_extra",
+        "size": 398152,
+        "sha256": "234c1fb7df48d3abf894509c441e737d70e84efa2a04d8e1f799a3af53f4020c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/Resources/unity_builtin_extra.gz",
+        "packed_size": 85777,
+        "packed_sha256": "3a7cdd2a221bac19f8bddfc6d424341ba52bf8d4a061b177ef1a87e648151d90"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/quellen.json",
+        "size": 26948,
+        "sha256": "e4e904b400d1dadebaf5465abf18465f43016727ca1eae72c594d4c76882dfb9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/quellen.json.gz",
+        "packed_size": 2277,
+        "packed_sha256": "628e0e86dc291c7a846ac7c39aee55df1fd9c01e393c492fe42120950c8507ce"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/orders/A001.json",
+        "size": 4328,
+        "sha256": "84bc45b66c921e4e88c071d009700c1ff42f2e641dbdba063583f977cac78bbf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/orders/A001.json.gz",
+        "packed_size": 1411,
+        "packed_sha256": "306ab11e3119b56252b8774e57017954a5b4191f36a6ba42d5064bc4ce4d685f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/orders/A002.json",
+        "size": 2800,
+        "sha256": "f48d5c2a870e98d2eda7efe75175780c1e7ec6fc27d71fa6943bddc7c0b28760",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/orders/A002.json.gz",
+        "packed_size": 982,
+        "packed_sha256": "0200e32733cff029590d4b98f3cd166efc284125507df7dd3b86eb5159e8ab78"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/orders/A003.json",
+        "size": 4123,
+        "sha256": "c915ffce9e8242c3eb99c5b2109179baa8cf5baf37be739f830ee9f19f8bb6b5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/orders/A003.json.gz",
+        "packed_size": 1263,
+        "packed_sha256": "bfb4a6f3a2c989620afd678c16e9b1492bceadf8b25c4de006d7ad4cfcf1b803"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_AUTO_KOMBI.json",
+        "size": 544,
+        "sha256": "b0a72cdb901be21af96d92bf5835037912f2ecea31c0570df2f8e41983923f3f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_AUTO_KOMBI.json.gz",
+        "packed_size": 331,
+        "packed_sha256": "2c63580d93202ff8c83a35df7ba132be952c04626f3694b6d312a6f792489fbf"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_AUTO_LIEFER.json",
+        "size": 548,
+        "sha256": "ea976bc848e435a79d263a81b7861114ae0e21d4c3022c42b9d476ac2be4d69e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_AUTO_LIEFER.json.gz",
+        "packed_size": 332,
+        "packed_sha256": "c5ae027902822cb970543d45a1eb5ef9bd885b09a3c3927d873a6e1dcdbad913"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_BAHNSTEIGLAMPE.json",
+        "size": 520,
+        "sha256": "ff10f002db5a4457453fceb3d0ccca803130f1ebe4b476dce7d54053c6a4c6b9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_BAHNSTEIGLAMPE.json.gz",
+        "packed_size": 318,
+        "packed_sha256": "c4d7a2f08744dcb366d5e797962a9337c2958ccef6060c884671558afde4aeb0"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_BANK.json",
+        "size": 529,
+        "sha256": "9f168d70c10b71def5ab01cd5789501b67afeffc1cc31af168c9297efac79e1e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_BANK.json.gz",
+        "packed_size": 312,
+        "packed_sha256": "c43b59e441cc21e2c403135f628212bd69872eb56913dc69b4b09324d439683c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_BUSCH.json",
+        "size": 501,
+        "sha256": "1f53526958533227e10340ab8f7f6e232fddba64ddc8a86f8730f65ba286a56e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_BUSCH.json.gz",
+        "packed_size": 298,
+        "packed_sha256": "58b901e925e671c5c762b2936fef0d11bfc2d38b8c5a1fcfbd55851ecc5f8fdf"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FELS.json",
+        "size": 504,
+        "sha256": "35b813a346a1db8b208a93d91b78a41e04704fa1968c94da78879e1d8b381cfd",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FELS.json.gz",
+        "packed_size": 301,
+        "packed_sha256": "aa80e85ac242f3036b846995d344a2634f822f1d6119d71ba402d5e906b31032"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_BAHNER.json",
+        "size": 506,
+        "sha256": "0df2a53c7b33d537d2125d8a17b1d1241697024b7b8e36a14c54bb00876a8d18",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_BAHNER.json.gz",
+        "packed_size": 313,
+        "packed_sha256": "0b038411b640f6ae5938646033028ff4d286c58198c59b8a41819453a4961757"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_FRAU.json",
+        "size": 510,
+        "sha256": "404d6932a71263290b69c63d9b722cc3ca8b3629986d87369c2c8ab03cbb74e7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_FRAU.json.gz",
+        "packed_size": 315,
+        "packed_sha256": "99c6fffe6166cb286dd58fc71b3190d1dc6c7447ab2c2be1ba317061a3e4f0cb"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_KIND.json",
+        "size": 495,
+        "sha256": "0b4d65cc23236c46139eed0de7363dc21844993c79ffc2f2c9872c0b937d2cd6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_KIND.json.gz",
+        "packed_size": 303,
+        "packed_sha256": "fe1204a35b9435468ad42d10539ead2fa1d0052acc3406e98518d8738b360a1e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_MANN.json",
+        "size": 508,
+        "sha256": "68c9d986ce52ddef90fbb0d20a3f192000fcc57ca463989787194990c9cd24c2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_FIGUR_MANN.json.gz",
+        "packed_size": 313,
+        "packed_sha256": "d5e4f9f9b54e031f65dc6619e9f19720f0686ef0381bf51504077d9088171c2e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_LATERNE.json",
+        "size": 507,
+        "sha256": "7716a2c2eeec86d9cd83a54e55c0063356ce059495ca62d5e7681d600a2679a0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_LATERNE.json.gz",
+        "packed_size": 313,
+        "packed_sha256": "739403dd052c93b4f03aa4f0199b6f323326e9c649ed2756f804af1d0ebbdd9e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_LAUBBAUM.json",
+        "size": 515,
+        "sha256": "64e0ddbec6a9fd10a447fc5b47c8a0bf1c196a1e91dcdf8997c680aa0f0ab305",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_LAUBBAUM.json.gz",
+        "packed_size": 310,
+        "packed_sha256": "deed362128f4824c923d8ce93c95d3f55231df9815e4cd52fed7fb37e254315e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_TANNE.json",
+        "size": 509,
+        "sha256": "5841881bce6c1bd1667e319f457abef0f4f3a39bc03b929570c645127c4ac1c8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_TANNE.json.gz",
+        "packed_size": 308,
+        "packed_sha256": "da6d367bdddfec66df86a370e066d333d293f6d9c339e50051d198c42c0b1a38"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_ZAUN.json",
+        "size": 536,
+        "sha256": "c9e092452993f3a0a3210d9b9f8c3049611130a25c201f3392d2ab10b1897281",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/accessories/Z_ZAUN.json.gz",
+        "packed_size": 323,
+        "packed_sha256": "e02036f0376a9d03da5b6a9543bdac6b4746d38dd3f96cc2ff7a95fc0f209711"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/M_72881.json",
+        "size": 1935,
+        "sha256": "8b65a5dd8b5afc6204f404f150895aecc65597a7e32cd949635dba05180e0c09",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/M_72881.json.gz",
+        "packed_size": 786,
+        "packed_sha256": "2bd128a04ecf9381b841a97953a48d5c5e489fbdca158511115f013dcf0a036b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/M_72886.json",
+        "size": 1964,
+        "sha256": "a1a46526b5fc1bd16102e25a7c3d7f9a3d799c0ce689a6ab5a37fea2356ded16",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/M_72886.json.gz",
+        "packed_size": 807,
+        "packed_sha256": "fc70378b71e40b6eae4eb08bc78895370c125feaa2093c3b8bbe8735cf14c6d2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/M_7289.json",
+        "size": 1794,
+        "sha256": "e181929440543e2979d7681bb12c903c70b972d7585f01bc90e4311f6798e706",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/M_7289.json.gz",
+        "packed_size": 678,
+        "packed_sha256": "7d2980d32de4c1712ebcb61c4f303f42971697292a54244694bcdbbbed3b8bee"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_BAHNHOF.json",
+        "size": 552,
+        "sha256": "3fd8e687ad5b2cd064f8e586328d0d17fca42dafb2b114bccf3003bbc2a85e80",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_BAHNHOF.json.gz",
+        "packed_size": 334,
+        "packed_sha256": "02afd4718061a67e81968d946ccce7a07657ddc6efacb21899784315cca7f79a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_BAHNSTEIG.json",
+        "size": 551,
+        "sha256": "af02190c568f04f606d37c6dc97b8f729c2c665b15a96ca7f62d6c4a220cd67d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_BAHNSTEIG.json.gz",
+        "packed_size": 323,
+        "packed_sha256": "d07891bbfab8631989e3850b0b449726cb132dede37a8c6e20b9d3413cbd31cd"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_FACHWERK.json",
+        "size": 546,
+        "sha256": "72227c97b2808a87069ba6da57a4c04be7637420beb0aa7b48d919d6a3efca71",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_FACHWERK.json.gz",
+        "packed_size": 325,
+        "packed_sha256": "28bb5b52f1a6cc0eda3a76cb7536ea7dde6f6a205fc76789c449b6783aa2cc9e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_HAUS.json",
+        "size": 545,
+        "sha256": "dfb4a81a647baadaa529c196af54473bda465d339fcd7e58a91155f3b76c9341",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_HAUS.json.gz",
+        "packed_size": 328,
+        "packed_sha256": "9fbf861b285199703aeb5f53a57d450fc6b121864d05bf2071a7f329561c31f6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_SCHEUNE.json",
+        "size": 542,
+        "sha256": "08948b46f3f797397f23eed24fb03e22ffc623f9ecf6f96631d81827571e5c41",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_SCHEUNE.json.gz",
+        "packed_size": 321,
+        "packed_sha256": "b1b0c047ddaf111ce7cc84e90bc1078924178b038e4f70ba8a3dc3307c82a48f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_SCHUPPEN.json",
+        "size": 546,
+        "sha256": "e5454e23f058b2e7cd1b3e09acd794b718fbe119744b26a1d30a8b14c88b5c1e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_SCHUPPEN.json.gz",
+        "packed_size": 325,
+        "packed_sha256": "2ee08006ec35fd54356d7f6c85141af08aeacd1b1321e9225416fa630c851fc6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_STADTHAUS.json",
+        "size": 557,
+        "sha256": "167d9d145e39158bd047fdefe5d2c64e7e9251e370f5536816762d1fe1b8f47d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_STADTHAUS.json.gz",
+        "packed_size": 330,
+        "packed_sha256": "14c98d436d751ec4f4fe62662a2adf149bef60870bcfdef2873f5a12c87210d9"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_STELLWERK.json",
+        "size": 546,
+        "sha256": "62de2874ebe090943e213c9d4c375b08290509d39a88b8b679c5e6677b6d21fc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/buildings/Z_STELLWERK.json.gz",
+        "packed_size": 323,
+        "packed_sha256": "0f04990c7c8938b9ac8dbd2acc929f2e059ab39bf4648cb8df49053c013ba419"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_7009.json",
+        "size": 498,
+        "sha256": "ff27b4e57b2c386532909bff544232cc8bbb916d9c876362a4efa2cce90d163c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_7009.json.gz",
+        "packed_size": 323,
+        "packed_sha256": "c022faf267dcb16b9a5c2789414e3aae7df7e18262140265999670e19771c5bb"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70142.json",
+        "size": 514,
+        "sha256": "8669284e52e23bcda55225f6a87d6b62e368bd6a8ec127aef895be0c19a6a05e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70142.json.gz",
+        "packed_size": 336,
+        "packed_sha256": "d8794598ed112a3ec2420fbb19c84bc9bf9d63902c6e9bb3dbc5f5d463940f16"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70172.json",
+        "size": 507,
+        "sha256": "a03e0822c1dae30f8dd294ac5ffd6c330a3788bcb92dbc466ab2b457815085a8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70172.json.gz",
+        "packed_size": 334,
+        "packed_sha256": "9005db1275237306440481bba7a5e3f9cbfe17e993a9ef24fc9beb7103f682b0"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_7019.json",
+        "size": 485,
+        "sha256": "c060acb07fcb7778eda09d84e7dbd2d338f1c38fb5685ec8526f70ef5fb9cab2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_7019.json.gz",
+        "packed_size": 315,
+        "packed_sha256": "6cd50033f9207bffb81b429cd8c8a1735a276f43c6f7b89d65085dc0b3423fd1"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_7023.json",
+        "size": 497,
+        "sha256": "6af6aeb31a9348ab710818e84a435656dc92806102ad9243bcfdb119b01f48f9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_7023.json.gz",
+        "packed_size": 328,
+        "packed_sha256": "c4323961fabc85f9e31965634b6fa38881bd1e6b26031b11aa8b45680262430a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70231.json",
+        "size": 525,
+        "sha256": "7a7b14e0672534ca839b9e3623d27e40a0a001cc9b63c52c06451b776c3b323e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70231.json.gz",
+        "packed_size": 338,
+        "packed_sha256": "0760120445f199dfca18cc834a81c1f8e432f687ae9e980edd70cbdbb7f801b6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70253.json",
+        "size": 507,
+        "sha256": "a4b2bb8baee6ebcb881ec4aaf0988bd6af74f20a7cc201aac1a96462f3cfb2f4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70253.json.gz",
+        "packed_size": 337,
+        "packed_sha256": "03f24bdfd793f5451c0fb00e41c4f77d9dda3ae0dc9f2741af88e825bfff8c0c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70360.json",
+        "size": 503,
+        "sha256": "83044c1d4e8e0ade79fa0cd7d85184707a9b5632ee540b13c46d0f99d4ade683",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_70360.json.gz",
+        "packed_size": 327,
+        "packed_sha256": "4124604eb183c9b439df1e47514238deb2b5c112ae6cdec4fcd1e04f661291b4"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_74101.json",
+        "size": 589,
+        "sha256": "4bf449aafb03d15ccbb4e9fdc4417eae0826502818c5e36dd99106d50670fcbb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/catenary/M_74101.json.gz",
+        "packed_size": 380,
+        "packed_sha256": "11e52837f50b2d6f59fd2f6991236effec7d3f254d6862baa59cefc3f67a8a88"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_5022.json",
+        "size": 445,
+        "sha256": "f1c5548203bba02f4170c3b35bb7f1c45923d7d68f3a91b358a52800412a8cf0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_5022.json.gz",
+        "packed_size": 290,
+        "packed_sha256": "87d9e9b332f3b28360f1c0e5473f679bda94fa5e2078a6fc254ef8425a871475"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_60116.json",
+        "size": 593,
+        "sha256": "ce945db7e72732e36baece092030468933511e294e217f24df5400ac94d53b77",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_60116.json.gz",
+        "packed_size": 370,
+        "packed_sha256": "305c20a38c7e5795c2601c7525cf05eafdab4dea77b949184d7627068ca395a7"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_60657.json",
+        "size": 497,
+        "sha256": "caf82ec78a01daa270988ff743eb6365786e0329c2e9ae651859cb4ca76014ab",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_60657.json.gz",
+        "packed_size": 301,
+        "packed_sha256": "19c44ff5de86f26229ea25b33e66160e2c8958d37697c83408445d3d5a59f844"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_66361.json",
+        "size": 438,
+        "sha256": "44149599da87723e30127b8f207c388c3e4d11d4b8d5d82b021366bbe198292f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_66361.json.gz",
+        "packed_size": 287,
+        "packed_sha256": "1fdd2f984328a811af548c9904de1b1f38ce192e094a204192a23b06669cd699"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_6647.json",
+        "size": 450,
+        "sha256": "4159b925e4a7e67f60f42253c1f7f2adc38377cd4aed865ab1db729e31b13d38",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_6647.json.gz",
+        "packed_size": 298,
+        "packed_sha256": "f7133045312b721ab55d25f47741297d6ef491758cf38fc30cb2b827ad4ec11d"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_72751.json",
+        "size": 595,
+        "sha256": "ae99ef8c65879fd87cd891153c30cf3ce5c29255299c3f37fa995ade1b3a325a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_72751.json.gz",
+        "packed_size": 360,
+        "packed_sha256": "a896cd0afa7d38898d8bb15775ff46a07b098b24d1fa94c07fad59b694dfd67b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_74030.json",
+        "size": 536,
+        "sha256": "e54c25616c6a089459b5e7f9b6a7b01af7d11ebb203a1cef65df5bc5ab77325b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_74030.json.gz",
+        "packed_size": 332,
+        "packed_sha256": "11878c731917c3e381a429b8a7b3dec745c0d9ccc00a8fca1a7dd1413709b648"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_7522.json",
+        "size": 521,
+        "sha256": "3e7d61257ba3ae64181294c94186dd645ef041dba0a87b4bb7f6b21481f1925e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/electronics/M_7522.json.gz",
+        "packed_size": 324,
+        "packed_sha256": "02ba85a1116d598e351cd5075390b2b8069d86aef6ae3f2e3018a77ad004a681"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/extensions/M_7287.json",
+        "size": 510,
+        "sha256": "b70b996eab7d6a6b65791b56e7b73ec0fc07b9d060b39c48378f13ecd362bef7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/extensions/M_7287.json.gz",
+        "packed_size": 332,
+        "packed_sha256": "3f78751698c7a0c97aec25612a73b7fa0e4e3c37555979abd8b459ddb8486d67"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/extensions/M_74871.json",
+        "size": 504,
+        "sha256": "52b7551f1e6b0c276cdc545369a4e60c60336fd8371cffcab6ef0922e118f7af",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/extensions/M_74871.json.gz",
+        "packed_size": 331,
+        "packed_sha256": "f78a5b8f4fc0b5024458c845cefc2d95a04d301dfe490a36ead88c5e79f674c4"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4410.json",
+        "size": 1209,
+        "sha256": "7bd9ddf901eb80e35ca45026d0393bf418713fed2d0e0787d4e59d9aa2ca10ee",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4410.json.gz",
+        "packed_size": 646,
+        "packed_sha256": "a3432cfb95afcf19dd80a0e4756182658b39e8412f1f5de5e8c8bd59288d248b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4415.json",
+        "size": 1367,
+        "sha256": "5aa5d415857a15bdf251db22c7ecf0bc63702e8bf1272b10e24a624e21871ffb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4415.json.gz",
+        "packed_size": 737,
+        "packed_sha256": "ab2f3859a9d161fd09eedc7422d898ccacc22499938cb0b496630d551e0f88ca"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4423.json",
+        "size": 1200,
+        "sha256": "f825f0a1a4416fad27d4ae84115f56eafd6d7492332bd393705130e444c088cf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4423.json.gz",
+        "packed_size": 646,
+        "packed_sha256": "f387f839c5c4d4f8f3a4206a632940e04b812dcd656d4c1a5d6f290875128129"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4430.json",
+        "size": 1232,
+        "sha256": "84d37f651ff61bfc0de14a3e4cf06d4ebde8ccb2d93b62dcb6229235235c87b0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4430.json.gz",
+        "packed_size": 658,
+        "packed_sha256": "06a5a06b922b7740d2a3c4d373625cf31b032d674664fa6bad345c037515f213"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4431.json",
+        "size": 1224,
+        "sha256": "ec1738d9404b1a27cacd5302cf4eaf5e2058b0ea11437928e38b40faa5c709d2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4431.json.gz",
+        "packed_size": 656,
+        "packed_sha256": "3acbb9963de2c2b9932e6d8d07c0c1c69ea11fbd69250cf9be08eaa4367c5b19"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4440.json",
+        "size": 1252,
+        "sha256": "04a2df5e36bda1a1fd09bd5db2ad2a2e3e248939c004768b1e50c4d351676443",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4440.json.gz",
+        "packed_size": 697,
+        "packed_sha256": "920dd66ab6208f97c290a2c6342f5982e32d3dc279a31f282aa825e15707753f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4441.json",
+        "size": 1316,
+        "sha256": "18c344e5b77aa703174fe78fb966c2b56d566be31ba8fb3d5c400f72ef5f6d6c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4441.json.gz",
+        "packed_size": 727,
+        "packed_sha256": "64f795ddd6d13096e2a622bbfd2e48a167800ea2ec782b1648665c383a2994c2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4442.json",
+        "size": 1299,
+        "sha256": "a9612802bc36fe27b38ff8cc417d7c1c6d0c6e4b45271bd0a6d9961684e8b0a7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4442.json.gz",
+        "packed_size": 716,
+        "packed_sha256": "212ccf53f89fb9e452817b176df5c4ef6b62009a0e7c3299ffba06d812f826de"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4459.json",
+        "size": 1194,
+        "sha256": "e2019570f32efbadf32260d1412bca6a76f04508d7f9e4172aa7ed6857bcbcde",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/freight_cars/M_4459.json.gz",
+        "packed_size": 645,
+        "packed_sha256": "b42dfd791570e3f32685f564d8f313b818730cfc43019b2922cd001f99b341b2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_BRUECKE.json",
+        "size": 463,
+        "sha256": "ae0a69e6fabf618199b9af92c4291f5c9f7126fabd96bcab76428cc9f136211a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_BRUECKE.json.gz",
+        "packed_size": 293,
+        "packed_sha256": "2d460b6d1f212934403e009e1d10afc3f710d1502dd4a8519b09252e45e5a2f5"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_GELAENDEBAU.json",
+        "size": 485,
+        "sha256": "0f2847a526f97492dacfb2945e854aa9fc23e7e11a2944ce47e04e997829a1a3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_GELAENDEBAU.json.gz",
+        "packed_size": 310,
+        "packed_sha256": "8bbd7688034e30eaf9fd8f185f388f352daf4a43fc58abd9cae3d76db0b8a925"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_PORTAL.json",
+        "size": 449,
+        "sha256": "c9a7dafda7daae353749d0c882f6a2248bf362bf6c7322016cad0e03520eedc6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_PORTAL.json.gz",
+        "packed_size": 278,
+        "packed_sha256": "1446a2a18741aaea4f5f731b404b896eeea1e2e04b3fc5f67fe7b538ed718e2e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_STRASSE.json",
+        "size": 447,
+        "sha256": "6c67813818d1f251210d6485358324375b58feacea9ef9e15a5aba97a994c472",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_STRASSE.json.gz",
+        "packed_size": 279,
+        "packed_sha256": "ece4d4351657ceca53459a26129a74afb869a91ae2560ae9bd4e898954549a3b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_WASSER.json",
+        "size": 464,
+        "sha256": "fbc904c944cdbc8d5e7a8af9b1bbb896eee795334290992c6b5ba69aae26719f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/landscape/Z_WASSER.json.gz",
+        "packed_size": 301,
+        "packed_sha256": "c19d8210f3415e5ffb45a5ec271b521e7af7c4b10a966a1f46bdc27592476175"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_3000.json",
+        "size": 1701,
+        "sha256": "56caef46ddd5cf82888767b4067b7605bcd7c97acab4e4791bbc8a0078e4705c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_3000.json.gz",
+        "packed_size": 951,
+        "packed_sha256": "8f3d2e3a9c82ea58698da74499e232c4babc2ccf61309e67a2e1776436083e86"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_3085.json",
+        "size": 2077,
+        "sha256": "34dd0c9cf95665609797136e1cbc34ca1fb4b23fc6944cea3a87a0ba25715e9e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_3085.json.gz",
+        "packed_size": 1074,
+        "packed_sha256": "a3057767cf6f44b25f6de45cba343776bcb620c5d1f8239fd80bc44626c601d4"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_3095.json",
+        "size": 1452,
+        "sha256": "323ca074f09976c55e3f4936ea14ef3ec2debaaa19ddd05ec03853e6275c2ba6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_3095.json.gz",
+        "packed_size": 789,
+        "packed_sha256": "e9029b6b82063f40d910e8e33158eabe5aa0b1d0d797bd4bbd2833c5df5c501a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_36244.json",
+        "size": 2512,
+        "sha256": "14e676a9eee357895b09456f0ba81678642f43b9ccd64961bb8d18ef5c0c493a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_36244.json.gz",
+        "packed_size": 1259,
+        "packed_sha256": "76b8d33f53465535aaaf4a655caafce9571cd24ec3a260206d0ccad98d5d7a4e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_36501.json",
+        "size": 1630,
+        "sha256": "5e8b146e1b5f04b6e1f0c16d36917b1b7723e7e1c2e65496fa5e9cd44c6f3cc3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_36501.json.gz",
+        "packed_size": 850,
+        "packed_sha256": "6d3ccf8efa422a3d41caa6e1e79f746f7abe89ab8aef5baa57458382c2d120ee"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_37576.json",
+        "size": 2404,
+        "sha256": "1675f106efcb75fa179d3645bf5dc36d24741bb6555cc67fbaaf94047a3d9987",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_37576.json.gz",
+        "packed_size": 1186,
+        "packed_sha256": "bbeabd9c00b103ad5001d4b2e7f01feb94dc8dd4e654330be7b1763fa6b18604"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_37649.json",
+        "size": 1884,
+        "sha256": "cfef5a8bc4a531e3e635d7185565a911bcbd2f0f9996bd2fe01f3dfcd1c9b123",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_37649.json.gz",
+        "packed_size": 935,
+        "packed_sha256": "9ce7113e9e8aec2719ec8ea8fee8559de956fccd81010c2e9109862877342bd8"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_37805.json",
+        "size": 2121,
+        "sha256": "468a043e672053b6a3bc2faa0b39362a84a9701229fbb5e8767ba0beeb5737d1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_37805.json.gz",
+        "packed_size": 1007,
+        "packed_sha256": "48e17ec981a741ca918cd5e2bbe2e6c27595c8d259ae9ce60ebb8660a0b5909c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_39110.json",
+        "size": 2203,
+        "sha256": "01c6872347ee1df4cee0d14ab95e9078891a4d3cfd16f5b33fde748a68282b92",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/locomotives/M_39110.json.gz",
+        "packed_size": 1102,
+        "packed_sha256": "aca261eca9b68adcbff9164dbd70bf364e438a3bdf4f9b0bb023ad536cd8c116"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4107.json",
+        "size": 1251,
+        "sha256": "d655426205a1b577653cfb7802fb8ad389fde9bdb888e6a0abac2517ee476d3e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4107.json.gz",
+        "packed_size": 675,
+        "packed_sha256": "3b8d7a94f2f805af835a96f32a0af9f2827183eeb8616d4d773aea13fde616a8"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4313.json",
+        "size": 1238,
+        "sha256": "a8e62185ba685d016a40b168550d54379621dede6538d52e795ec68fba18faa0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4313.json.gz",
+        "packed_size": 675,
+        "packed_sha256": "b7fd1fcc550feaa0500d6f5580385c35110fd1aedd3748494b389e82920dfd85"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4314.json",
+        "size": 1225,
+        "sha256": "8788cb7865c4225d91d2c4ccdaccd75132f1e36c37af273e9e6585da84140d85",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4314.json.gz",
+        "packed_size": 667,
+        "packed_sha256": "b3ba1cd191d906a30ff77857195c82e6ecc90f78c8a4e439a885898bea233d8d"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4315.json",
+        "size": 1235,
+        "sha256": "13a4aadf1ad77219961b9bcec50da9916807bb3b7ef87d7f49a645ca28102f68",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_4315.json.gz",
+        "packed_size": 679,
+        "packed_sha256": "6c8d24d1bada1fab891719c276c243e3f1d91b178c8407c257f070c226a92eaf"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_43800.json",
+        "size": 1265,
+        "sha256": "aaeac859e83786fc3113d085a37400663377d079af551784ee2509f98aa0f263",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_43800.json.gz",
+        "packed_size": 703,
+        "packed_sha256": "19dc6dc9bc2d2b5552c28fbb00a53f4adf1ec4449ad1ffd99b07dc27cce65e3a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_43810.json",
+        "size": 1275,
+        "sha256": "cace569fcad35fed5cb0020f70f08e4b74f702256cda8421b4d3966d8c69fdaf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/passenger_cars/M_43810.json.gz",
+        "packed_size": 708,
+        "packed_sha256": "225b138d592262f97ce741ff9b7fb09554fc2fa0c3a06000e6d1e1de1c29d251"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_7039.json",
+        "size": 674,
+        "sha256": "80cda850ee3ac6552d9b5ea4a077585af928f01bb4ebb8c938322765ec86ed54",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_7039.json.gz",
+        "packed_size": 411,
+        "packed_sha256": "68d314c39dbbbc236d18fdb5062c5fd695a1dad6c5d53017c9a74ae57aad2814"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_7040.json",
+        "size": 686,
+        "sha256": "c84a39891a7bbc5204b9d0ce2231427f983cfdbefb075d4ced401958c5fd1107",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_7040.json.gz",
+        "packed_size": 421,
+        "packed_sha256": "5e24a0d0ce0eb7bf28fd2b1dab0f450cf0a0d9697fb41a5c3bc2ae75f1ce6ab5"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_7188.json",
+        "size": 664,
+        "sha256": "7fc2741aef0d2374f424ed4eac18b21fd3afde71af941d85cd01c1ab0a64a4d8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_7188.json.gz",
+        "packed_size": 401,
+        "packed_sha256": "6ad1e7d9b4bc7fe43acda1ec4445ac75bbef0a38b09e43602f2e0a417ac74c8b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_74391.json",
+        "size": 804,
+        "sha256": "080313769692749997ec628ab8fbf76b1c310b90754c6f74b180355e5e140c03",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/signals/M_74391.json.gz",
+        "packed_size": 476,
+        "packed_sha256": "3978c69e24c781f8872feb7eb2ca1778c36c7141a1aab07a8322243b80f65d20"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/E_60010.json",
+        "size": 579,
+        "sha256": "8a88f4d101b078e2a5939c7a3336f454334fb9019aeac50837c61aa0af5ff32c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/E_60010.json.gz",
+        "packed_size": 347,
+        "packed_sha256": "7802c6a7d4f1c0ccccb32e6a5d06f075180fa5836e4a2b39e2b91eb371afc95a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/E_BUERSTEN.json",
+        "size": 543,
+        "sha256": "7cfcb8961fad3364021ac00b12bb58c4e83162665b5e5513d98ecb7066870247",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/E_BUERSTEN.json.gz",
+        "packed_size": 341,
+        "packed_sha256": "5c8141baec4c8af7a6dd40879d456603e817a66ec431f3fafc072ad3eeb6bac1"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/E_HAFTREIFEN.json",
+        "size": 555,
+        "sha256": "0ee8b2df0fdcb20ce49f36a287c4877e3804b3911ef14311158cd212658e4120",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/E_HAFTREIFEN.json.gz",
+        "packed_size": 351,
+        "packed_sha256": "b57e97502283ce5bb66ab0d1977e8934ce6e97e162e63bdf4b57b66421d3b369"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7149.json",
+        "size": 493,
+        "sha256": "05dbd5c698766a5e0edea0e9849c34fbdaa025fd15cddb41257b138310f57bfa",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7149.json.gz",
+        "packed_size": 307,
+        "packed_sha256": "8bc1b3bf8a242e46b06bde4a2fca02ffbe95141137b06b4b129e22095b2e2b92"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7164.json",
+        "size": 618,
+        "sha256": "6df4996254fafbe8697cfb7d36ebd8ad99a7bda1f786b7825cbf4f748669f18a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7164.json.gz",
+        "packed_size": 383,
+        "packed_sha256": "cd52fcbe9e177824b68461f7523cf4abadf1ea317b763ab0824dbd66f5c16a14"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7185.json",
+        "size": 510,
+        "sha256": "4a87f0edcae264d7fbb7312c42b4fd4377d665aefd2f99538f43f26a46f339e6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7185.json.gz",
+        "packed_size": 320,
+        "packed_sha256": "d4b41ab85d8e10c5b8bc2f0f89a81441f18bb4bca0f1dca323b107b5babdd5bd"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7194.json",
+        "size": 502,
+        "sha256": "91664f9f97ae5ec175a29bd610f7fcf5351dce86638eb644387e7cf88012c995",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/spare_parts/M_7194.json.gz",
+        "packed_size": 316,
+        "packed_sha256": "d58b205251a9cc46f6fd8fa7fcd965bb1106bab6dea861841e73af6efd29249f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2257.json",
+        "size": 1031,
+        "sha256": "5001c690e0c62e7980c96e47b50a5eb2092454004ebb2042721a3a8244e08e5f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2257.json.gz",
+        "packed_size": 521,
+        "packed_sha256": "497ea2e5749d0c68b8e795f126d9a984f6549d2288f2b0b5ef82a497a6d98dc5"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2258.json",
+        "size": 1024,
+        "sha256": "e75585c384f59c0eaff7234146369af939525f41b934f7abd9cc53bdf446069c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2258.json.gz",
+        "packed_size": 517,
+        "packed_sha256": "7f7c08b392b2f6d2880f64776b3d42999b4a4325c99a02933b65561de17524a2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2259.json",
+        "size": 1033,
+        "sha256": "1a1c20f8b43e02d26691ee8f077baad250788dcdde1f1643915a6759116460c9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2259.json.gz",
+        "packed_size": 522,
+        "packed_sha256": "4ae49531ddeffdc593480bfdfe5d6cb322ac937d7251a81eeac7371d89645ad6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2260.json",
+        "size": 1657,
+        "sha256": "11bb20bbd4576e94b87cf13c6f9d8e57858a8949bfdad74362ebcf24f1799b62",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2260.json.gz",
+        "packed_size": 595,
+        "packed_sha256": "fd48db4d0f8c5d3fefff5397821c2c87016225c7876817c714b5a97b2d006208"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2262.json",
+        "size": 1158,
+        "sha256": "1adf589c39249d26bc9309192e16319d117e205753d072e1f13ce565ea42a325",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2262.json.gz",
+        "packed_size": 572,
+        "packed_sha256": "53c886d2ea55bb79f34aa0d97b1cb081064c5f8d053c00b0f6b53e0faf8844e9"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2263.json",
+        "size": 1160,
+        "sha256": "859a99627417b1cc614799d25536ec27222c630cc1560b75b9f0dc3ef323a4b6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2263.json.gz",
+        "packed_size": 572,
+        "packed_sha256": "8a1749dffca38a392529233c56d25a9d0c1b7adbbe210081022d2d1906b2b4e6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2268.json",
+        "size": 1224,
+        "sha256": "0f1d55aba3f0b5bd165f767e212272bc3dde0a91700b43c19351592f41215824",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2268.json.gz",
+        "packed_size": 574,
+        "packed_sha256": "b9baa1e9f7201b23c334d70c9c3512255763dbd0e0d93a2ed67b081e00092ebf"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2269.json",
+        "size": 1227,
+        "sha256": "f173374fbad57d8c0055ccfb1c617e56fceb102779de91a4c7b70d8710df3369",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2269.json.gz",
+        "packed_size": 575,
+        "packed_sha256": "c49c3c7ccddd5e0b41a01789948af30af8047d780fc3c90d16d3e8b9164fb2ab"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2270.json",
+        "size": 1268,
+        "sha256": "c6aa031583e231f1c2e0d407af2565af8c95f05924ecb924e96b804c27bbc773",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2270.json.gz",
+        "packed_size": 540,
+        "packed_sha256": "c5aad7ba5306a973943c4f999fcffc433d78e4049218927e0ccadff83bf994f1"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2272.json",
+        "size": 1034,
+        "sha256": "6b6c467526f9aae59e4406bfced08b9053eaac2548bd6660358b2c5159fb8319",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2272.json.gz",
+        "packed_size": 518,
+        "packed_sha256": "7dc47546d1870934cd9c1adc92b9793f69dfc004d2cbd4e1b570dc797bfb0b59"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2273.json",
+        "size": 1036,
+        "sha256": "4e3acea36194318dec6977f47d4267b34080fde4f8dd59e3e96e48c1cfe5a84b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2273.json.gz",
+        "packed_size": 519,
+        "packed_sha256": "c5c71c14d4ecf7db3224a947d808b5ddcbd3df15f64b621122b98a9c5e7ec7f7"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2275.json",
+        "size": 1668,
+        "sha256": "cac29ccde16c610dfe0c4deb8663118de79bbf34e7bcbe9322ca2230b8d0326d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_2275.json.gz",
+        "packed_size": 602,
+        "packed_sha256": "92cc4a628861bc7783a0699d241158de5c90d1a70bc66a6b5198cd4a2719caad"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24611.json",
+        "size": 1154,
+        "sha256": "59ebf9f93103fe30ea6a9d31b962f305fc6cf2a50be23d18f1f4ba533f29fdc4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24611.json.gz",
+        "packed_size": 527,
+        "packed_sha256": "4b73bd7ae9110ff86ce95b8af5f5053a5a8835f76a97edb612428dd15c2f06dc"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24612.json",
+        "size": 1156,
+        "sha256": "6943f7d319e7371f45e9f62526cdb5b7bfe2b93644be5fd1606713da7b0afce9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24612.json.gz",
+        "packed_size": 528,
+        "packed_sha256": "b6d2917f143789a75d3315753ea621a491f923d1c23ef5a3da3b2a3a706695ad"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24624.json",
+        "size": 1608,
+        "sha256": "0a8cf7b8c7f5bf43b924020fd7e662da5eb42b7b6b7a17aa21958502b6c13ce5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24624.json.gz",
+        "packed_size": 572,
+        "packed_sha256": "81bcccac9e47cd5eb6ef48c64824be86f92d4a6def71b2759bb6f432199423e2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24630.json",
+        "size": 1441,
+        "sha256": "7e554c8d9444e5b1d1a1fb1585650841e5402d9124a6a2264b06387776fce986",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24630.json.gz",
+        "packed_size": 538,
+        "packed_sha256": "9d576a2ebbd5eed325d583549876489c955d74d3c31fc0ecf4ed17a7af15ac11"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24640.json",
+        "size": 887,
+        "sha256": "72270cf367f27e7d7bcf9c06e3e315f54376d729167e6f4327fd0985e56edac9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24640.json.gz",
+        "packed_size": 432,
+        "packed_sha256": "4151fdf7135f4bba9cdd18a69cd3665dcbdd9f5c4961567493f93168b6c68d02"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24649.json",
+        "size": 888,
+        "sha256": "d63d2f251346fb7831719e9f84b1741691e6bb6d796fab13cf887036bcd1c0eb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24649.json.gz",
+        "packed_size": 432,
+        "packed_sha256": "9a30f6d634cffc78215757c3005d441454c5cc2d878eeaee54bd02d44edbe32a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24671.json",
+        "size": 1276,
+        "sha256": "14d38d97e6574dc8318196f527f3a0030236e5aaaf70c3a81577d012fdd1d6c1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24671.json.gz",
+        "packed_size": 526,
+        "packed_sha256": "21c1052413bad70b0feb3a1399c4285c298983dbd8ab238fc8376c9548e56377"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24672.json",
+        "size": 1279,
+        "sha256": "ae608ed5b01cced0e4419652ef6831e9b8fd38c95f1a732bc631538ddd73954b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24672.json.gz",
+        "packed_size": 527,
+        "packed_sha256": "d5c3480d09e7fef9a36de35818caadaa4bffc19db36d38d125e5c1d7e2b3190c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24711.json",
+        "size": 1053,
+        "sha256": "a69dad3655f159c62022f1dbbb9203f67334138eacf47c5d4a1917cc3920e0b2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24711.json.gz",
+        "packed_size": 512,
+        "packed_sha256": "31bf4229af1b8fd2e24e5d5974548d29216cdf08eb91c49cfde2b979c7d2b99b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24712.json",
+        "size": 1055,
+        "sha256": "2c2ae1f0708a8e009b932f927f9eb4041492b7550204dd5236c5fc356b846f3c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24712.json.gz",
+        "packed_size": 513,
+        "packed_sha256": "93311db990a2f9efe48e010809f6dbcd3b9e42fb3a3719e36dd007384029ee68"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24740.json",
+        "size": 896,
+        "sha256": "3f14055792e04f9c682a836b761961ac00a7cfaa3cd568a0c19e2c9e3cba1883",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_24740.json.gz",
+        "packed_size": 439,
+        "packed_sha256": "1e6ab2a28aad7b0357481629b4bc91b19223093276f5dedb047a179fc7c66cf2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5114.json",
+        "size": 799,
+        "sha256": "9d94ae5c1c787e67518098d6c3d3ef7a5e497aa88c2d5be356c1d01360c5f4aa",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5114.json.gz",
+        "packed_size": 407,
+        "packed_sha256": "ac68eff075298e5528775c7a9f6bec4b071693d5600fa649b9f3c303f4d395e3"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5117.json",
+        "size": 612,
+        "sha256": "2a1edc318ae18e6c7e6ff120f7e3387c12d94b2465a24e43bde64d16ebf011a6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5117.json.gz",
+        "packed_size": 363,
+        "packed_sha256": "466a15f19f18029257c24373d47bcb3fcd402891656677418647c4f3cc3aa1ea"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5118.json",
+        "size": 1122,
+        "sha256": "36901a5fb211e02750e7c35a51a1bc7c9254e6eb7ff9efa549b272a1b01c713b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5118.json.gz",
+        "packed_size": 501,
+        "packed_sha256": "5749d0d03ae66e1c8f2cbf8d03f9f54f3a939f74a99959b31bf363cf88c04f06"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5119.json",
+        "size": 1125,
+        "sha256": "9747d3d8964f3db745096992f7171d83fdc8a33898a75c5ac5f87c17b2ec81df",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5119.json.gz",
+        "packed_size": 504,
+        "packed_sha256": "4c94f45119fca0b7bcadc1441f91e5e9776c01cffa53b014638eea17ce5128c6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5128.json",
+        "size": 1479,
+        "sha256": "21d390403e61cf5bba99d2f5e4c36be67b271c3bfd66902362ba8844f7cf7753",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5128.json.gz",
+        "packed_size": 523,
+        "packed_sha256": "30f26495fa87cc5ec7c48553d3ffacc695af6050f2244fbaa41a031a64ba2c98"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5140.json",
+        "size": 604,
+        "sha256": "b1a03aa809a894dc0f910d2fed4b36f0c345187b19b4f4d8ad581fca827d619a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5140.json.gz",
+        "packed_size": 359,
+        "packed_sha256": "eb3f8776870383800fe646ce65b731b55983787c2d4eb12766628ad3e6ad6d9e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5141.json",
+        "size": 1214,
+        "sha256": "3b4d005aa461c51e4e3d2c8d90b7a55074c5ae3400f3b826269f4e5bdc057bf3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5141.json.gz",
+        "packed_size": 519,
+        "packed_sha256": "1a88781c79e86217d0236e7b55745efd3d652fa52a3c35867bf85e66a02f7f10"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5142.json",
+        "size": 1217,
+        "sha256": "74db30d9a1cf27da542d090348a9819ee4ee2129303c17bf72adeee500776d46",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5142.json.gz",
+        "packed_size": 521,
+        "packed_sha256": "e5b85c76d463bb618a328151a7b3efec4d2c605179792ec48cd1653cefc626c8"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5202.json",
+        "size": 614,
+        "sha256": "847c2cf26542dc17dbf747502d486849f61c7771061d69385a602fdb3931b831",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5202.json.gz",
+        "packed_size": 365,
+        "packed_sha256": "058d9c649ecd470127dce7c854f72341c20bb00aaafbb8ab5f6d1f06bcab25ee"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5203.json",
+        "size": 1097,
+        "sha256": "73b75763a15af482dc5959a4b61ab2c723bf82f9b149217c1641e836ada41c0d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5203.json.gz",
+        "packed_size": 523,
+        "packed_sha256": "ed98646f0a5321512614fe975000d9a960f0c925133e1049c5fe58b1d4e7de1a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5204.json",
+        "size": 1099,
+        "sha256": "a8656457caa2a516b4dcf732487e80a5dc4e2238e8d2c9229e5623abef297a9c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5204.json.gz",
+        "packed_size": 525,
+        "packed_sha256": "251c6ac96b94a4a7ffb3a7e729d50d06e86a00d1603662c0d6ec52ec8120f046"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5207.json",
+        "size": 1578,
+        "sha256": "9edc92f3a5940c4355948afa40bc9356b80182b4f862abe527129912efcc26f5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5207.json.gz",
+        "packed_size": 569,
+        "packed_sha256": "c8071947f4948b9e78c26e4aa5ae534be6365f71bc1cff528e48e7ba7f83cc57"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5211.json",
+        "size": 900,
+        "sha256": "85cf1677f455fc6f8abe80e92d3e40943d852ebe309b3f20e0e3c779e98d3bc9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5211.json.gz",
+        "packed_size": 476,
+        "packed_sha256": "91868e8b82152e214cb3f39972a77b5c9783a0f20deec4edf61fb768fe9f9be8"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5214.json",
+        "size": 1279,
+        "sha256": "b3699fc48eaa438b5b01f00cc75ac1bffa8a76f7d7e28941c1ff414228c7dde7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5214.json.gz",
+        "packed_size": 461,
+        "packed_sha256": "fbc1a1b73f3a3c2b86706d6540baea1e5f6ac14c5f2b5691ae034452044cfa84"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5215.json",
+        "size": 820,
+        "sha256": "4050d37d93338ade3cd926651924921972e6fed4f3dd49355cd81823cba8d789",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_5215.json.gz",
+        "packed_size": 421,
+        "packed_sha256": "b306074080647e408bcf9a1d36a33e46d2ec7f48250b41c9e7d016f61850bf23"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_7286.json",
+        "size": 5719,
+        "sha256": "35a03e528367d6a10b5532401cb632ea0ba4859a894b668032e9ce6a96c86164",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_7286.json.gz",
+        "packed_size": 1004,
+        "packed_sha256": "09543057107c9dd5dd8800b17124154c1e443030ac8d3d0c0f93ee310ed85cd7"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_74861.json",
+        "size": 3912,
+        "sha256": "e0b9bea74a7cc4a9de4ee656b4fb20164cd61849d5f49cde4fb5887bbe1a3142",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/switches/M_74861.json.gz",
+        "packed_size": 915,
+        "packed_sha256": "f947db4fe69d8d7480dee696a164ab5e570a1f8f71f94bc2a96c7626d13060a6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2200.json",
+        "size": 872,
+        "sha256": "acebd38bd3d1169f5c3c8e619c36fa90c2ed6833163c58b0540684a94675b113",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2200.json.gz",
+        "packed_size": 483,
+        "packed_sha256": "18d7c36e09443e20cbc4e8d7e35d1459b5a00ed5384199476763dc5d2d8726d4"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2201.json",
+        "size": 870,
+        "sha256": "0aa64f9dc26ea2267d635ffaa5cfea9e9186c1d1eff90eea2c85208b2e8691d7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2201.json.gz",
+        "packed_size": 481,
+        "packed_sha256": "db24a014090328b151bbbb85c3af4d2d7a8aa63cbc5018ece915285655a5d7c2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2202.json",
+        "size": 870,
+        "sha256": "8a323f79bd671d9bb8667bd2c27fc8d0569c0ac56f792905c1b6fc8e35b4734b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2202.json.gz",
+        "packed_size": 481,
+        "packed_sha256": "cc97eecd156abff6a6e5ff584f589504cb4703df74e6172a66807fcbbf225376"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2203.json",
+        "size": 870,
+        "sha256": "c758a8b1da7ad1ea2f2e2ff99a5a66ddec1e0dfcaa7c15a3113bb6cafaecd86a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2203.json.gz",
+        "packed_size": 481,
+        "packed_sha256": "afaf07638382b72a1350ede9eea9cac6fe5abc1d126e135b7ffc333805ec48ad"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2204.json",
+        "size": 874,
+        "sha256": "7a00d3a4a9fb0fcf41d0e6a4391cd2032ee787c00681cfe1d8720676b6e2963f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2204.json.gz",
+        "packed_size": 485,
+        "packed_sha256": "7071bf3b76e522c7b0b66ab7d21e2b23300bbb59770ab83ba0ab54f49100bae0"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2206.json",
+        "size": 876,
+        "sha256": "a1b1ed62bd1197ee1c79edc893650467926c1a7bd741e750d3c39a42875bd821",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2206.json.gz",
+        "packed_size": 487,
+        "packed_sha256": "18fd373202571dd3a73614ca0e7ecadc15a139819dfd840a053fcd7c22a512cc"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2207.json",
+        "size": 872,
+        "sha256": "d7947bc15411d0befbc3bab7bd504841a864550f262fa2987cbd268039f8b85e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2207.json.gz",
+        "packed_size": 482,
+        "packed_sha256": "e995284f30fb1e2425ff5e15d4230d90d58338eae309032c2c76327991805aa9"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2208.json",
+        "size": 874,
+        "sha256": "f51266deb3efc099da11421384550b1f3f359bacdc2eda41f4aa44b09de503d8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2208.json.gz",
+        "packed_size": 485,
+        "packed_sha256": "7b425fb654469f63519690f359d9b65b8250aaf29c06a5ea5f93792c5d23c7ec"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2209.json",
+        "size": 876,
+        "sha256": "1adac1b124951d9f484ab276d8bd026151e3d774e93057bfecd9418130e24ee6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2209.json.gz",
+        "packed_size": 486,
+        "packed_sha256": "9e6b1a3e325597f15e396cb7a499f63e0a9d5029a34830de75115ddca50f9c88"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2210.json",
+        "size": 901,
+        "sha256": "32ae9ba4a284953ea8277877d752985da3cab64e8eaee06992ec1d6bfd83d736",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2210.json.gz",
+        "packed_size": 501,
+        "packed_sha256": "102ad61f5de2175afd9c201cd61da1e450c673aa6aed9b6ab0b5a2144d14c97a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2221.json",
+        "size": 897,
+        "sha256": "418ab742c600ee16e65f7af7d457b153629fdd22706cfb7442cdd2db085cbf7b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2221.json.gz",
+        "packed_size": 496,
+        "packed_sha256": "5e77ec3289709a5843a4cd0a2dc776bc6bd1ce9808f88189b0eb5fc9c494f504"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2223.json",
+        "size": 897,
+        "sha256": "3ed02d31bb31219b64180e18a33508bd968dff1ca6aafbfe59dc814da9557ddd",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2223.json.gz",
+        "packed_size": 498,
+        "packed_sha256": "c542ba8ff5b76ea3a1d939de05d35040bc85c73c7a1ace65d2e936bfbb76995a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2224.json",
+        "size": 899,
+        "sha256": "e075232f1364ae118d72f4d30e826926553475235ad91b17eb6252cf01d9ae06",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2224.json.gz",
+        "packed_size": 500,
+        "packed_sha256": "ba3624cb618d29acbdd0747bbe31575b0011a9281718a256dff03307f823b134"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2231.json",
+        "size": 901,
+        "sha256": "0f0517e48f725998f219962c54b80aa89bdbc4b281783e1bde0e15034c36e2a7",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2231.json.gz",
+        "packed_size": 501,
+        "packed_sha256": "81c69d8de0ff1a0665c3e0d6c29758d0a04a9c6747e396d38e14aafb65d85ec2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2232.json",
+        "size": 905,
+        "sha256": "265e517013b787abd1650777884e5c7f6ec34d08af5d0b711b86c86f820128ee",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2232.json.gz",
+        "packed_size": 504,
+        "packed_sha256": "0ea0ae658a10d9766e8bff279274142a08229ab40c7e230cf4e3ae71535a4051"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2233.json",
+        "size": 901,
+        "sha256": "7c4aeafc59802e0c5048e78eb6dcf995ac06be96227004f98fecb70f1cf818e1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2233.json.gz",
+        "packed_size": 502,
+        "packed_sha256": "d5bb95b172d816dc3d9583977095595434ca29018d13df866beaaf5e7ac58545"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2234.json",
+        "size": 903,
+        "sha256": "79947cbe8e9c99ea9839239a9193700e2bc4b3386cdd057390c5216410af4d8a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2234.json.gz",
+        "packed_size": 503,
+        "packed_sha256": "5dab0bd5ce45016edf01108c38dc4b9bf282592eb42f403d2a20b3973f046280"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2235.json",
+        "size": 905,
+        "sha256": "9a80de4570dd5fe862982861587918266e8d25a5fa7ea489a51bbc3ca5fdba20",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2235.json.gz",
+        "packed_size": 504,
+        "packed_sha256": "83b151ac875f40f3d4dc87279836500bdb6144182f274adc32518d6a69be71c2"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2241.json",
+        "size": 901,
+        "sha256": "4db952fcdb315b4ed3afab546a64846f5b639932a27f6f725958c96374a1a6e2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2241.json.gz",
+        "packed_size": 502,
+        "packed_sha256": "35f218f622012d3b59601c893361fe65027735b2f2e90410cf1de777a60d6433"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2251.json",
+        "size": 901,
+        "sha256": "5a5450cf9e7469e79d4efd316f1b097a7891c2da3ff4ee71a9f3bc22719437de",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2251.json.gz",
+        "packed_size": 501,
+        "packed_sha256": "773369e7c705d2507e63f85c4ec57465c2b60989edcd4c173390365e2c38ed03"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2274.json",
+        "size": 908,
+        "sha256": "06639ded6e3018552f9d72311c34e61547bb0733b413798fc85f5917ee91f02c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2274.json.gz",
+        "packed_size": 507,
+        "packed_sha256": "d98a80c96aab8c146a503ebf42972a74c5c864c48393074d90382adb3c3156aa"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2290.json",
+        "size": 898,
+        "sha256": "8fb4c21a57c64d3e48f6fae5cc83de9f45c62df15ec224905d51c1bc0f263c67",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2290.json.gz",
+        "packed_size": 495,
+        "packed_sha256": "31fa2c73c18d93db52f08794f6b604a2f9ee2ef66de493b562994c1ff7737a3e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2291.json",
+        "size": 923,
+        "sha256": "5053744e0ff45b0040411e0a8687cfc519811feb52d1aedeedf1ef9c96d854d0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2291.json.gz",
+        "packed_size": 501,
+        "packed_sha256": "01e3da38e03e937f4e5c228b394b7474a395295fbf12b327841bf595a1824b03"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2293.json",
+        "size": 874,
+        "sha256": "e7e7c8b984b692aa674f7a70316b95a013ccfd0fb65b50dcca7fa8fc7535b889",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2293.json.gz",
+        "packed_size": 485,
+        "packed_sha256": "7816725c8d40713307220c3742311bbd05157db41e8001d049fc409c14267ab8"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2297.json",
+        "size": 899,
+        "sha256": "6b4595a14b3ec12b7c92cce165a374541e4520823c375d25c882a5c7fbe19940",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_2297.json.gz",
+        "packed_size": 494,
+        "packed_sha256": "ab6f5011742a91657c8c52f5144361486e794742c9d528af7ce0c58509b66a6e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24064.json",
+        "size": 728,
+        "sha256": "cc55bcfedf928baf930531342c9e4288605051313c2beb244e2dddb59b9abfde",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24064.json.gz",
+        "packed_size": 397,
+        "packed_sha256": "a26c4365986b6e923580c2ab793adbd36828924279a241ef565f3c438355d485"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24071.json",
+        "size": 728,
+        "sha256": "65ddc9d461899934ce7cb708e7fa3bb189c185db4ae8c18fd142821d1a0efb20",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24071.json.gz",
+        "packed_size": 396,
+        "packed_sha256": "8d22653eb9c9ee04d56f3fe2732d5c67615abaa35b145bb30dae46a5e60ff8ba"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24077.json",
+        "size": 728,
+        "sha256": "fcc0c705c245e71c3682046d3c9934b356bc434c93020eeb93192634fb430880",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24077.json.gz",
+        "packed_size": 395,
+        "packed_sha256": "7c978694326fc935d58bf81311724209fbf8add799c3e2af8fa58e13b6ac463b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24088.json",
+        "size": 693,
+        "sha256": "fab533128f7053c0f44a996bb1e241ada04199c471a6effc328f804e9cfe280d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24088.json.gz",
+        "packed_size": 389,
+        "packed_sha256": "98976a03a834d85d0cf12750538b4324e3d17eff3e1f0bb1595bc48f5897ac88"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24094.json",
+        "size": 728,
+        "sha256": "4038aae93c7a0dae6a06609253fcb1eb239870ab6a7c815113141b4538f7064e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24094.json.gz",
+        "packed_size": 396,
+        "packed_sha256": "7fbe8251b325f9917ca53da45e8d1aea9f862d132d2302eb3d339e77041b3e3f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24107.json",
+        "size": 752,
+        "sha256": "e1426ab7d4effe6f76ad734987511c9b9a840694ed7114f00b5f3b9f7702033c",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24107.json.gz",
+        "packed_size": 409,
+        "packed_sha256": "5784d07d5d71dc74bb31d373094f865e0f4b68ee6078ac514b9034f88c3183d9"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24115.json",
+        "size": 750,
+        "sha256": "69cadbca652387988e500eff2d12166796f0c07a98d97dd2d9822a7c29140ddb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24115.json.gz",
+        "packed_size": 410,
+        "packed_sha256": "9ababa146ae45f3fbc0bfeaf922ab497ab3fcbebc28d661295facf516d2492af"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24130.json",
+        "size": 750,
+        "sha256": "d7d7507927a3b9d7c8ebb0b9aea5cb23393a187d3c93e7d7db9eac01ab2a7382",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24130.json.gz",
+        "packed_size": 409,
+        "packed_sha256": "9b6fb0303f9209344a43923c127d9c5c2f52109480fb74f8bd10d8015f25df0b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24172.json",
+        "size": 730,
+        "sha256": "dcb2f04248c003aeeec2ab6da772b3acfc28fd0281607bd3c76030160a930501",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24172.json.gz",
+        "packed_size": 397,
+        "packed_sha256": "0201d96a58d3f1d7f9424083a44d35ce9ffcea6e2fc5d865c0106b59474c0450"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24188.json",
+        "size": 730,
+        "sha256": "f178dae3060574be4e5e8b4e4fa72e017c21c8d23a22e53607745d7c59b22ff6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24188.json.gz",
+        "packed_size": 397,
+        "packed_sha256": "90f78ea1392fece631958b0ca29c1d55b0559f98ab12bce27193b066ef596e33"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24206.json",
+        "size": 756,
+        "sha256": "e490d85385e4447a96890d60aed8bb17fec17e10f5739fd5ccf100c36fb69604",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24206.json.gz",
+        "packed_size": 414,
+        "packed_sha256": "76b5b999f7ce63b2a593e09cc5e55eaace394a3a19a7a5c4c39b5ef500e221aa"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24207.json",
+        "size": 756,
+        "sha256": "8d43c572392265f3c3ba6cdc9e7c36cec9467b0f1dc654146aeb23e262764df9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24207.json.gz",
+        "packed_size": 411,
+        "packed_sha256": "cb002dabb36b88331376dae03cc7068967ace44edb0260c2b6f3703c00b6e876"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24215.json",
+        "size": 754,
+        "sha256": "f4b728a2be6f4e31d5ab9446a957467bfbddfd935b1de63ff86b44afdf208df9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24215.json.gz",
+        "packed_size": 413,
+        "packed_sha256": "4ba43b73796537a6bd155cd1b23d7199982bfd080c98f40ca95262b308e9fb8c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24224.json",
+        "size": 758,
+        "sha256": "c3182a52346f1bed7578dee7605fe2fb868ed3aa33cf5548106fc42743a87909",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24224.json.gz",
+        "packed_size": 416,
+        "packed_sha256": "2b3359cd375ec226b680891a534b228264a76d2db633b7fa3b682677e10ce59c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24229.json",
+        "size": 729,
+        "sha256": "bb225414a0a5f5566f75fcd007ce652b90ba3bc3b6bfa4e284aa18cb28f56226",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24229.json.gz",
+        "packed_size": 395,
+        "packed_sha256": "9600d57dc7090fa2a0990222ec987b3b528cb24ad145f4a67775b5d72ccf56ee"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24230.json",
+        "size": 754,
+        "sha256": "cfed0283ab940ae38484c12c79ef70b4130d520ffc3053d3c15d85cd6a2dd945",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24230.json.gz",
+        "packed_size": 412,
+        "packed_sha256": "cec13fa52fad6cdee72379dafb8185a76149597bfc29f3269da90433accbee5a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24236.json",
+        "size": 729,
+        "sha256": "e5aabe986ac651872a938df6c9dced5df65226ad41fe4d6ccf03d2d4ced09cfc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24236.json.gz",
+        "packed_size": 395,
+        "packed_sha256": "9a8baf33bc2a625e1ba7a88b058fad52fafa1bf110a046d3128634c70c1e92f1"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24330.json",
+        "size": 750,
+        "sha256": "571288e1db6585bc9a2f3999e226c03936e623dfc5ca51959e3e18db01daee84",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24330.json.gz",
+        "packed_size": 410,
+        "packed_sha256": "1bf7afe3319fdae20830d90836e569ab2c71108d55760c2a5afdbadae72fbfeb"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24360.json",
+        "size": 726,
+        "sha256": "de88313954a23aa31797dfaab2f5217391af62847254e3c7f271d5b05e363aa0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24360.json.gz",
+        "packed_size": 392,
+        "packed_sha256": "c9573ea6f532b12a81c7bf595ad36d91ec1d8fdf3d91842651962b9fd48c99c6"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24430.json",
+        "size": 754,
+        "sha256": "67b2beb8b70874fcc436099f6eb5ed92d961bf76ffeb9d25bdf51f495b29e181",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24430.json.gz",
+        "packed_size": 414,
+        "packed_sha256": "45e5248551b98bc6fea7f0602554316c80e981fce7adb0a3e7ecee6193ee8ff5"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24530.json",
+        "size": 754,
+        "sha256": "29312e11e9552478e3d1a7884592d71b952cfbd1bcb89b66682798d350e5081e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24530.json.gz",
+        "packed_size": 414,
+        "packed_sha256": "84a6e4db1a4946470be287ad5ff0e058750014cb41aa94aaaec9ffbfd0b2562b"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24912.json",
+        "size": 760,
+        "sha256": "3dc63968f4a35feec95c50cd6a0f59633c09ca736a542099afd7c1d5d28fc939",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24912.json.gz",
+        "packed_size": 415,
+        "packed_sha256": "5791599df2987144f7f424cfac3bde0a0d2cfd083149ce99f3c0b2c9f827c89a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24922.json",
+        "size": 775,
+        "sha256": "9700383f65e64c45b3ac961eaec2d75a826ebb93bc6320b1a9f99a63140868a3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24922.json.gz",
+        "packed_size": 412,
+        "packed_sha256": "edc08e3df58e1a5b95922d585217b3b9c03a0cbf36f20e3de42f82569258bd2e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24951.json",
+        "size": 775,
+        "sha256": "15eab931c3350cf46b08bbcd9391d4097fff96edad393700d4c74527449c838b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24951.json.gz",
+        "packed_size": 412,
+        "packed_sha256": "2f2ff3741427a79b4b2baed766c35933afc3a398c0085442b0d954b5aa53316a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24977.json",
+        "size": 847,
+        "sha256": "163535eba2e7fb1035e3945f52bd600dd53eeb3a724d151822710fd0d190abf8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24977.json.gz",
+        "packed_size": 454,
+        "packed_sha256": "9b530fa94b41d5fa2f9300649d6ae702efb04ac132bf0613a8ee8e66e46b46e3"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24997.json",
+        "size": 755,
+        "sha256": "c9426821e8865db6f2c125fcf277e18514b60f70e07d284dad2753aa61302a35",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_24997.json.gz",
+        "packed_size": 408,
+        "packed_sha256": "bde1aebae197448ea0b1337bbfcd074a9b92c75b89c75768cd2a5de9b10dfd35"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5100.json",
+        "size": 689,
+        "sha256": "0a9966146e84877c94946f1e0552818c22ab6d07783d2dbeeb9bbbd95d41cb4d",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5100.json.gz",
+        "packed_size": 384,
+        "packed_sha256": "b76f853a9f14caa575e111dee26c6b2a2b72c84c908fd784448d2e5b0a3f0305"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5101.json",
+        "size": 688,
+        "sha256": "a1d0d42e7cf23e0fb58fd2adf399d788596ef8eeda515a275973efd2b22f894e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5101.json.gz",
+        "packed_size": 385,
+        "packed_sha256": "5264bc58828fa56408b0eccb54b42469f2b79080258bd71ae2b56ce686df017f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5102.json",
+        "size": 690,
+        "sha256": "155d0350dad983158bac05cd0c91fef4331fa62bac2eeb77a2d868ff21dc33dc",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5102.json.gz",
+        "packed_size": 393,
+        "packed_sha256": "a72318736b82f97a2772973bdcbcce3027e29bd6f2d8b0259b3a56e748175332"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5103.json",
+        "size": 703,
+        "sha256": "9428a25d3476552d9ededdcde5b30ceac88b54d1e555b0a9656b27514ad86423",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5103.json.gz",
+        "packed_size": 392,
+        "packed_sha256": "1daa29a679638688d8f60e41e987916cdc3495b46068861811c92b9629d1b5fb"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5106.json",
+        "size": 659,
+        "sha256": "1c1b49ef86d63b2fda48907ed78c6d69933ff8b4978344042bd4e671ea4f4a19",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5106.json.gz",
+        "packed_size": 374,
+        "packed_sha256": "7a495ae4fa39bb03df3293a1fc1811541efa9315c0feedc32573036056adffd7"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5107.json",
+        "size": 658,
+        "sha256": "8883d2db09be7f8a051e19661754ea6a4775e47e5cdd976d0ba52c06fe862083",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5107.json.gz",
+        "packed_size": 374,
+        "packed_sha256": "106067452e0d9e80cbd811b74914db189b3f30c6518d62f99fc3afeb8dc0688a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5108.json",
+        "size": 658,
+        "sha256": "debef3abb4a175743fcd39402d2c8cdc4a949a45e2bcf507db36e584925bc474",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5108.json.gz",
+        "packed_size": 374,
+        "packed_sha256": "3ebce56f3088e2ec11df322a0ac122211d608a57dc4f0ae79005026f84d1164d"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5109.json",
+        "size": 661,
+        "sha256": "220b1e2b9d895fe24c2ac8bbe2dff0fbced774f9b9d7790cc67046160aa1b335",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5109.json.gz",
+        "packed_size": 376,
+        "packed_sha256": "a96f7f011cf1fb4ca34bb6b6c42920f8df0ea6ba0939dc94ee914ff3023cdfe9"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5110.json",
+        "size": 660,
+        "sha256": "e655ad6e38ad2334fc4b2ed819acd65b13e61ea317839f403524ed7ac50a18c2",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5110.json.gz",
+        "packed_size": 375,
+        "packed_sha256": "ab00c30ef1c98b7b39b406c6e62a8f9ff75ac90cd0b92b8dd03867b560ddf00a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5111.json",
+        "size": 682,
+        "sha256": "ed79a7d644369d21e89529a1f4fdfd58738461c08fcc7c7e4718b3bac856ea7e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5111.json.gz",
+        "packed_size": 387,
+        "packed_sha256": "7ff717950f04095fbc25c5b943db157fa0efd30f923ebf9cb3de03c101a77904"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5112.json",
+        "size": 681,
+        "sha256": "b87b7b400bceb9a07729bb77ccd28dcfd92c27e020ce03668c2f6df66d22dfe8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5112.json.gz",
+        "packed_size": 382,
+        "packed_sha256": "4851841774266ba22928459364a483b5ccad181ae71aefc68b4bcd15305189e0"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5120.json",
+        "size": 801,
+        "sha256": "dfb7e51af7db49b47d7cc53d7a676c11b0409df8bca6ba16bebfa937039ff37e",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5120.json.gz",
+        "packed_size": 450,
+        "packed_sha256": "9b7b0322e68aedaac262812a4e8a8f159e84bdec1e5727585ef978749fd30850"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5129.json",
+        "size": 663,
+        "sha256": "39168658d13db561a29dc72fe3a6cdbbcc83cecf9e8a5f024eb029e525370dc5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5129.json.gz",
+        "packed_size": 379,
+        "packed_sha256": "20ed7eee9366475fb22b7baf39737b5e59ced08367d95db8433693ead5aaf3cb"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5200.json",
+        "size": 693,
+        "sha256": "85435095d80e798cdf23f717e820dd83d45cba6a9bb94ff15a1f5db98ed8b4ff",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5200.json.gz",
+        "packed_size": 394,
+        "packed_sha256": "98ff18952099f700e8b9911a85ae9dd6436199ef8a01d83972e38682d20a9629"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5201.json",
+        "size": 693,
+        "sha256": "1e1a6c0ce77d86c5d859d9530ccdb136f6b0119e627bccda7ff12a611004e5d4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5201.json.gz",
+        "packed_size": 389,
+        "packed_sha256": "057a221192b51463b243603dbbe77588a360325f7cdb08d68adf79c2ffc1f2dd"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5205.json",
+        "size": 773,
+        "sha256": "7ebbd36e9994b34b660a29ed831f96ee38a7418718d38775537cf139cc7d0eb1",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5205.json.gz",
+        "packed_size": 451,
+        "packed_sha256": "4704cbe14cd84d9d50aa1add7a079d8d0212280eeb37a819a280270492a11cab"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5206.json",
+        "size": 727,
+        "sha256": "038ee06a1e0d5d2f81d02d0d6d995fead0bd1e5d092976c4df0371f73180187f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5206.json.gz",
+        "packed_size": 423,
+        "packed_sha256": "af330ff0ae83260212518c164499fd8b49904bd8874ba5c77886c558c5f4a374"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5208.json",
+        "size": 661,
+        "sha256": "b8c4e3e63da516f387d1d64ec4fc7b1cb6428c5efc7fbb4724b821c98849f3e6",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5208.json.gz",
+        "packed_size": 378,
+        "packed_sha256": "0bc5a0d91bc23894d396541da6825e79f0547afd615ea7d035740a723c371019"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5210.json",
+        "size": 663,
+        "sha256": "99db95c330678aeee710855919ad1b2ddd1e4e42712a4d6c1281cd7fa2d85053",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_5210.json.gz",
+        "packed_size": 383,
+        "packed_sha256": "013640a3b1c676de2e0bda5d421cb4f4f53965bbfaad438e17b7b8c55e4858d0"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_7190.json",
+        "size": 757,
+        "sha256": "e585766f7a40047451bea99182154dca353f74cbd8610418b6ffe6fbb64097ae",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_7190.json.gz",
+        "packed_size": 430,
+        "packed_sha256": "ae4c51494070fe3dfb0fd99beaf76f2026079727acb283fc8843fffb1bbb19eb"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_7391.json",
+        "size": 882,
+        "sha256": "07279da6bed8a86275de05fe35bf7c4d1b9c008983fdde8c75338534ade3376a",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Datenbank/products/tracks/M_7391.json.gz",
+        "packed_size": 492,
+        "packed_sha256": "6563f604a65910bc4c3c5f5ad44ce81b140b4d74b3ade15d9acb4907b7076d5e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C1.json",
+        "size": 5293,
+        "sha256": "3086a68d0277db096614c210d7a63a5f2bc7d17b2126c537814f663624d9bedb",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C1.json.gz",
+        "packed_size": 785,
+        "packed_sha256": "ef673db9e137d337709c71afd1632bb36c858d997cfce0b5a21a1e2ebe155e63"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C2.json",
+        "size": 5112,
+        "sha256": "0b6dfa687b61b28c87f78f4d3761c1e24445c33ac686823c0484b5a4ce51d10b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C2.json.gz",
+        "packed_size": 733,
+        "packed_sha256": "618dfea870c518de726bb951a6853ce7a67d25b890c989c4bc7c731796266433"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C3.json",
+        "size": 9237,
+        "sha256": "97a4a5fc265f8c07b29e2a43cd9fce77547f0470a344cebc91c56db0c856f240",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C3.json.gz",
+        "packed_size": 1042,
+        "packed_sha256": "e2be63d574f2b91ea4b1f90ef7c39f183eb27eba1623957e549afa30d7cfb0db"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C4.json",
+        "size": 6683,
+        "sha256": "50aa4872adf165b2bd26fc1456c5873288ef5d1f9ed19c79722b686867f79809",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C4.json.gz",
+        "packed_size": 900,
+        "packed_sha256": "8c10e749fc3c6553b2984da82ca873c8dab9fcec8efadb21522b00e65b1ea50e"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C5.json",
+        "size": 8427,
+        "sha256": "2a679c5b14341c403b1f0800d8769424dcb25099f884b60f78b3340d889cd5e0",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C5.json.gz",
+        "packed_size": 938,
+        "packed_sha256": "c68bf48bcd1d1edf30952eeb278828b3238dd8b7f3f63dc129b6ba9489b924a8"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C6.json",
+        "size": 6738,
+        "sha256": "fc00fcbcc1985ba2e6ce8975e3a31343bd4f59705255179b1c0342325e8cc9d4",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C6.json.gz",
+        "packed_size": 1138,
+        "packed_sha256": "fa3faaea2e41af0804fe8161248cf30c96299bf95175687a0377a7bc7fa1874a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C7.json",
+        "size": 8385,
+        "sha256": "859e849676592238535ce5f93ec5e7e2c2e258fb73fbd32ace79e05a98bd77d9",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/C7.json.gz",
+        "packed_size": 940,
+        "packed_sha256": "8685cce9efb84f8809d531ca91be7e8f8594a0dc8834bc6d0a9279a9edfb3031"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K1.json",
+        "size": 5144,
+        "sha256": "0d2652a9a06fdd1fbf657b60148eb1e374efa283407fd5f249b815d3a3c586f8",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K1.json.gz",
+        "packed_size": 771,
+        "packed_sha256": "f7e0597f6578d9f0995da0ab1038d2a6095833b96db07126949b962b3b1bd29a"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K2.json",
+        "size": 5570,
+        "sha256": "2fa15f2adeb34c936db23a3d9ade9ddccca49f6c6d677f14d9070b52058e67cf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K2.json.gz",
+        "packed_size": 701,
+        "packed_sha256": "1b4b05ad5d7c05363e30ee70bc1cbf7ee941128e544a6d7e57a479f07da4d95f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K3.json",
+        "size": 9005,
+        "sha256": "bec1884abaadf7c2ff945c6347ee266cdcfd6683159538020978c790709cc594",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K3.json.gz",
+        "packed_size": 1005,
+        "packed_sha256": "c6b0a916c4621014ea2f0816e22f2570f9da673cc61c40c4e6671950a6994400"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K4.json",
+        "size": 6709,
+        "sha256": "50169d8c9ec1c159395e4b25ee39b12b627a1a1e7c67d336f0aca245d984da85",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K4.json.gz",
+        "packed_size": 880,
+        "packed_sha256": "99d32684a2c5c6b428f13c40d34782a6775f586c1b9ffc579d7165edd7065a32"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K5.json",
+        "size": 6684,
+        "sha256": "0a8ce4493777701ff9176387f7c75d1706b0faa9bd16bbccc95b87f363fdfeaf",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/K5.json.gz",
+        "packed_size": 1105,
+        "packed_sha256": "5746dcad62d398b3cdf4c2fc4638b91292e52e9a49d2bf63a5f13fb478adc92c"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M1.json",
+        "size": 5064,
+        "sha256": "ca83d151f9501f9dae9fb2a5f642a2f370329ecc4c74c1fc7727b39dbaad8ece",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M1.json.gz",
+        "packed_size": 747,
+        "packed_sha256": "d197f772ca499f9e051280b654c9012bbf65a0eb1ce9d0e5cc08ff6aa83dc5ee"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M2.json",
+        "size": 5185,
+        "sha256": "de919d364625b55fa615d9860f614b39586bb65036884a8bb2910b9a6d9fd2c3",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M2.json.gz",
+        "packed_size": 685,
+        "packed_sha256": "eb3ad8843c05aa024e9858f0b37a0d9a57a0f7d9658a77b37a576f16ede54f4f"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M3.json",
+        "size": 9021,
+        "sha256": "3c2a317d8da6e5c3b668b0c16296d24ffbf3a3433ceb392ad44a5f6b1fe51e5b",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M3.json.gz",
+        "packed_size": 990,
+        "packed_sha256": "846e6684bd8090b5367aec225f0e680adee73e6c320a0711eceffc526bce70ab"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M4.json",
+        "size": 6433,
+        "sha256": "2e670202fde94a3a6f1bef035fc545085e3f7047d48f4d72b3d1c404a0340ca5",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/StreamingAssets/Plaene/M4.json.gz",
+        "packed_size": 857,
+        "packed_sha256": "93f157a47ac5edc09f80dbb8256e34eef5d31e4a408197674058449e667f5e49"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/il2cpp_data/Metadata/global-metadata.dat",
+        "size": 8397544,
+        "sha256": "a31461adaabae55ec77100152eddf3fd5c82f46f788e392d2c3744c5a283c6ac",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/il2cpp_data/Metadata/global-metadata.dat.gz",
+        "packed_size": 2576471,
+        "packed_sha256": "e9423cda8de4f7456e3fb807dd7d67feae08ad9e73b47ffd072daa62cc9ec3e9"
+      },
+      {
+        "path": "Modellbahn-Werkstatt_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat",
+        "size": 337563,
+        "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f",
+        "url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/game/0.9.2/Modellbahn-Werkstatt_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat.gz",
+        "packed_size": 125085,
+        "packed_sha256": "7d710f944e023dadc413364d5c5328a7cff24d2c9aeb97117835a48fc531383a"
+      }
+    ]
+  },
+  "patch_notes_url": "https://raw.githubusercontent.com/AuroraSkylines/modelbahn-releases/main/patch_notes.json"
+}

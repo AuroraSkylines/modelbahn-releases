@@ -1,0 +1,27 @@
+{
+  "entries": [
+    {
+      "version": "0.9.2",
+      "date": "2026-12-28",
+      "title": "Now in the Aurora Launcher",
+      "title_de": "Jetzt im Aurora Launcher",
+      "changes": [
+        "Model Railway Workshop can now be installed and updated with the Aurora Launcher.",
+        "Run a model railway workshop: plan and build layouts, repair locomotives, serve customers. Or build freely without limits.",
+        "As many save games as you like, each with its own name. Your existing save game moves over by itself.",
+        "New since 0.9: turntables and engine sheds, overhead line, level crossings with cars, automatic mode, four seasons and weather, attic finds.",
+        "Your own real layout: enter the tracks you own, see which plans you can build and print a shopping list.",
+        "Free layouts now only stand in the workshop when you have opened them.",
+        "The game itself is in German."
+      ],
+      "changes_de": [
+        "Die Modellbahn-Werkstatt lässt sich jetzt über den Aurora Launcher installieren und aktualisieren.",
+        "Führe eine Modellbahn-Werkstatt: Anlagen planen und bauen, Loks reparieren, Kunden bedienen. Oder baue frei ohne Grenzen.",
+        "Beliebig viele Spielstände mit eigenem Namen. Dein bisheriger Spielstand zieht von selbst um.",
+        "Neu seit 0.9: Drehscheiben und Lokschuppen, Oberleitung, Bahnübergänge mit Autos, Automatikbetrieb, vier Jahreszeiten und Wetter, Dachbodenfunde.",
+        "Deine echte Anlage: eigene Gleise eintragen, passende Pläne sehen, Einkaufszettel drucken.",
+        "Freie Anlagen stehen nur noch in der Werkstatt, wenn du sie geöffnet hast."
+      ]
+    }
+  ]
+}
