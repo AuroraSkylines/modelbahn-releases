@@ -1,6 +1,28 @@
 {
   "entries": [
     {
+      "version": "0.10.0",
+      "date": "2026-12-29",
+      "title": "New sounds and a tidy office PC",
+      "title_de": "Neue Geräusche und ein aufgeräumter Büro-PC",
+      "changes": [
+        "All sounds are new: wheels on rail joints, steam, diesel and electric locomotives, turnouts, turntable, tools, parcels, footsteps, rain, fireplace and more. Sounds: elevenlabs.io",
+        "Steam locomotives now chuff in time with their wheels at every speed.",
+        "New sounds for placing track, planting trees, deleting, switches, new mail and working by hand at the workbench.",
+        "E-mail: messages are grouped into conversations by day, with folders, search, key facts, the sketch and the next step at the top.",
+        "New start page on the office PC: what needs doing, new mail, what is on its way and which dates are coming up.",
+        "The programs are sorted into groups and have their own colours. Orders show their progress, and the material list shows only what is missing."
+      ],
+      "changes_de": [
+        "Alle Geräusche sind neu: Räder auf Schienenstößen, Dampf-, Diesel- und Elektroloks, Weichen, Drehscheibe, Werkzeuge, Pakete, Schritte, Regen, Kamin und mehr. Geräusche: elevenlabs.io",
+        "Dampfloks schnaufen jetzt bei jedem Tempo im Takt ihrer Räder.",
+        "Neue Geräusche beim Gleislegen, Pflanzen, Löschen, an Schaltern, bei neuer Post und bei der Handarbeit an der Werkbank.",
+        "E-Mail: Nachrichten stehen als Unterhaltungen nach Tagen, mit Postfächern, Suche, Eckdaten, Skizze und dem nächsten Schritt ganz oben.",
+        "Neue Startseite am Büro-PC: was zu tun ist, neue Post, was unterwegs ist und welche Termine anstehen.",
+        "Die Programme sind in Gruppen sortiert und haben eigene Farben. Aufträge zeigen ihren Fortschritt, die Materialliste nur noch das Fehlende."
+      ]
+    },
+    {
       "version": "0.9.2",
       "date": "2026-12-28",
       "title": "Now in the Aurora Launcher",
